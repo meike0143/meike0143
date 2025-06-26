@@ -28,11 +28,11 @@ I'm always eager to learn new tools and frameworks, and I enjoy working on creat
 ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-## 🌟 Featured Projects
+
+<!--- ## 🌟 Featured Projects
 
 _Stay tuned! I'll be adding some of my favorite repositories and projects here soon._
 
-<!---
 meike0143/meike0143 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
