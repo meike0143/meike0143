@@ -1,6 +1,6 @@
 # Hi there, I'm Meike! 👋
 
-I'm a 2nd year student in the HBO-ICT programme at HZ university of Applied Sciences.
+I'm a 3rd year student in the HBO-ICT programme at HZ university of Applied Sciences.
 
 ## 📚 About Me
 
